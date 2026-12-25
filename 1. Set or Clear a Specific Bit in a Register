@@ -1,0 +1,16 @@
+#include<stdio.h>
+unsigned char bit(unsigned char reg,int pos,int mode){
+    if(mode==1){
+        reg=reg|(1<<pos);
+    }
+    else{
+        reg=reg&~(1<<pos);
+    }
+    return reg;
+}
+int main(){
+    unsigned char reg;
+    int pos,mode;
+    scanf("%hhu %d %d",&reg,&pos,&mode);
+    printf("%d",bit(reg,pos,mode));
+}
